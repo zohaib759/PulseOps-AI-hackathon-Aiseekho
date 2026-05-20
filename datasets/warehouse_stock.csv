@@ -1,0 +1,11 @@
+sku,product_name,warehouse,quantity,reorder_point,last_updated
+SKU-4421,Industrial Valve Assembly,WH-01,12,200,2026-05-18
+SKU-1102,Steel Bracket Kit,WH-01,450,150,2026-05-18
+SKU-7789,Hydraulic Pump Module,WH-02,89,100,2026-05-17
+SKU-3301,Control Panel PCB,WH-01,34,80,2026-05-18
+SKU-9901,Safety Gasket Pack,WH-03,1200,300,2026-05-16
+SKU-2210,Titanium Fastener Set,WH-02,67,120,2026-05-18
+SKU-5567,Cooling Fan Unit,WH-01,28,75,2026-05-18
+SKU-8844,Sensor Array v3,WH-02,156,100,2026-05-17
+SKU-1120,Lubricant Drum 20L,WH-03,890,200,2026-05-15
+SKU-6678,Conveyor Belt Section,WH-01,41,60,2026-05-18

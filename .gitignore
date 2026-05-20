@@ -1,0 +1,21 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/uploads/
+backend/logs/*.jsonl
+backend/.env
+
+# Flutter
+frontend/pulseops_app/.dart_tool/
+frontend/pulseops_app/build/
+frontend/pulseops_app/.flutter-plugins-dependencies
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

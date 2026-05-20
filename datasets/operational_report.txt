@@ -1,0 +1,17 @@
+WEEKLY OPERATIONS REPORT — Week 20, 2026
+Prepared by: Ops Analytics
+
+SUMMARY
+- OTIF: 87.2% (target 95%)
+- Inventory accuracy: 94.1%
+- Fill rate: 91.8%
+
+RISKS
+1. SKU-4421: warehouse WMS shows 12,400 units; ERP pickable shows 0 — cycle count required.
+2. Supplier B late shipment trend +18% vs prior month.
+3. Customer complaint rate 4.2 per 1k orders (+340% social mentions).
+
+RECOMMENDATIONS
+- Escalate procurement war-room for Acme Corp SLA breach.
+- Deploy proactive CS macros for affected order cohort.
+- Enable emergency supplier switching playbook.

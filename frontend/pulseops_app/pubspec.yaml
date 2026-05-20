@@ -1,0 +1,24 @@
+name: pulseops_app
+description: PulseOps AI — Autonomous Business Crisis Intelligence mobile command center
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  http: ^1.2.2
+  fl_chart: ^0.69.2
+  file_picker: ^8.1.4
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,13 @@
+OPERATIONAL ALERT — SUPPLIER DELAY
+From: logistics-ops@acmecorp.internal
+Date: 2026-05-18 14:32 UTC
+
+Supplier B (Acme Corp) reports shipment SHP-99281 delayed at Memphis hub.
+Original ETA: 2026-05-17 18:00
+Revised ETA: 2026-05-20 09:00 (+72 hours)
+
+Affected POs: PO-44102, PO-44118, PO-44125
+SKU impact: SKU-4421, SKU-7789, SKU-5567
+
+Portal status still shows "On Time" — contradiction flagged by logistics tracker.
+Recommend: activate backup supplier tier-2 per runbook OPS-774.

@@ -1,0 +1,7 @@
+[
+  {"id": "CMP-1001", "channel": "email", "sku": "SKU-4421", "issue": "Order delayed 5 days", "sentiment": "negative", "priority": "high"},
+  {"id": "CMP-1002", "channel": "social", "sku": "SKU-4421", "issue": "Still no shipping update", "sentiment": "angry", "priority": "critical"},
+  {"id": "CMP-1003", "channel": "phone", "sku": "SKU-5567", "issue": "Received wrong part", "sentiment": "negative", "priority": "medium"},
+  {"id": "CMP-1004", "channel": "social", "sku": "SKU-4421", "issue": "Considering chargeback", "sentiment": "angry", "priority": "critical"},
+  {"id": "CMP-1005", "channel": "chat", "sku": "SKU-3301", "issue": "Defective unit", "sentiment": "negative", "priority": "high"}
+]
